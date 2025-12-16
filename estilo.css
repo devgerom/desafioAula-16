@@ -1,0 +1,132 @@
+body {
+    background-color: blue;
+}
+
+.div-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+header {
+    border: dotted rgb(255, 255, 255) 2px;
+    width: 100%;
+    border-radius: 12px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+        background-color: darkolivegreen;
+}
+
+
+.eventos-js {
+    display: flex;
+    flex-direction: row;
+    background-color: darkcyan;
+    padding: 30px;
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+
+
+}
+
+.div-testador {
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    border-radius: 12px;
+    background-color: darkslategray;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.input-number {
+    padding: 15px;
+    margin: 15px;
+    border-radius: 12px;
+
+}
+
+.resultado {
+    font-size: 1rem;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.bt-testador {
+    padding: 15px;
+    margin: 15px;
+    font-weight: bold;
+    border-radius: 12px;
+
+}
+
+.bt-testador:hover {
+
+    background-color: darkslategray;
+    color:white;
+    font-weight: bold;
+
+}
+
+.div-p {
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+    padding: 15px;
+    border-radius: 12px;
+    width: 350px;
+    margin-left: 20px;
+    border: solid black 0.1px;
+}
+
+h1 {
+    color: aliceblue;
+    font-style: unset;
+    padding: 15px;
+}
+
+h2 {
+    padding: 15px;
+    color: aliceblue;
+    text-decoration: underline;
+}
+
+h3 {
+    padding: 15px;
+
+    color: aliceblue;
+}
+
+p {
+    color: red;
+    font-weight: bold;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-content: center;
+    background-color: darkolivegreen;
+    padding: 5px;
+    gap: 2px;
+    margin: 0 auto;
+    border-radius: 12px;
+    width: 100%;
+    font-size: medium;
+}
+
+footer p {
+    color: white;
+    text-align: center;
+
+}

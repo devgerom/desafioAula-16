@@ -1,0 +1,98 @@
+<!-- 
+ UNITINS - TADS 
+ DESENVOLVIMENTO FRONT-END
+ Discente: GERÓNIMO M. CAMPANELLO
+ 24 novembro de 2025
+
+ - ATIVIDADE AULA 16 -
+
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 16 - Front-end</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <div class="div-container">
+        <header>
+
+            <h1>Atividade aula 16</h1>
+            <h2>Testando eventos de mouse e funções com JS</h2>
+        </header>
+
+
+        <div class="div-testador">
+            <h3>Escreva um número:</h3>
+            <input type="number" class="input-number" id="numeroTestado" placeholder="Digite o seu número">
+            <button class="bt-testador" id="bt-tst" onclick="verificarPar()">Testar N°</button>
+            <label id="resultado" class="resultado"></label>
+
+        </div>
+
+        <div class="eventos-js">
+            <h3>Passe o mouse por cima do texto vermelho</h3>
+            <div class="div-p">
+                <p class="text-interativo" id="textoMouse" onmouseover="mouseSobre()" onmouseout="mouseFora()">
+                    O ponteiro do mouse não esta sobre esse texto!
+
+                </p>
+            </div>
+        </div>
+
+    </div>
+    <footer>
+        <p>UNITINS - TADS -</p>
+        <p>Disciplina: Front-End</p>
+        <p>Atividade Aula - 16 - </p>
+        <p>Dicente: Gerónimo M. Campanello</p>
+    </footer>
+
+    <script>
+
+        //Primeira parte da atividade ("verificar par")
+        function verificarPar(numero) {
+            const input = document.getElementById('numeroTestado');
+            const resultado = document.getElementById('resultado');
+            const valorDigitado = input.value.trim();
+
+            //Verificação de campo
+
+            if (valorDigitado === "") {
+                resultado.textContent = "Por favor, insira algum número!";
+                resultado.className = "resultado erro mostrar";
+                return;
+            }
+            //Convertendo para número e verificando se é par ou impar
+
+            const num = parseFloat(valorDigitado);
+
+            if (num % 2 === 0) {
+                resultado.textContent = `O número ${num} é PAR!`;
+                resultado.className = "resultado par mostrar";
+            } else{
+                resultado.textContent = `O número ${num} é IMPAR`;
+                resultado.className = 'resultado impar mostrar';
+        }
+    }
+
+        //Segunda parte da atividade (eventos de mouse)
+        function mouseSobre() {
+            document.getElementById('textoMouse').textContent =
+                "O ponteiro do mouse está sobre esse texto!";
+        }
+
+        function mouseFora() {
+            document.getElementById('textoMouse').textContent =
+                "O ponteiro do mouse não esta sobre esse texto!";
+        }
+    </script>
+
+</body>
+
+</html>
